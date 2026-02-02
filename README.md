@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm David Rivera</h1>
-<h3 align="center">Creative interested in cybersecurity and anything programming</h3>
+<h3 align="center">Technical Creative focused on Cybersecurity</h3>
 <hr>
 
 - 🌱 I’m currently learning **Web Exploitation**
 
-- 💕 I love **programming and building things**
+- 💕 I love **building things**
 
 - 🗣️ Something important to me is: **security - people deserve to feel secure and safe**
 
@@ -20,7 +20,7 @@
 <hr>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/phazercore" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="@phazercore" height="30" width="40" /></a>
+<!-- <a href="https://dev.to/phazercore" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="@phazercore" height="30" width="40" /></a> -->
 <a href="https://linkedin.com/in/david-rivera-47b582214" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="david-rivera-47b582214" height="30" width="40" /></a>
 
 </p>
@@ -32,11 +32,11 @@
       </a>
 </p>
 <hr>
-<h3>Profiles:</h3>
+<!-- <h3>Profiles:</h3>
 <div>
       <a href="https://www.codewars.com/users/PHAZERCORE">
             <img src="https://www.codewars.com/users/PHAZERCORE/badges/large" alt="Codewars Badge">
       </a>
 </div>
 <img width="426" height="120" alt="image" src="https://github.com/user-attachments/assets/8ff96c99-5690-4377-baab-5217a7a467f7" />
-<hr>
+<hr> -->
